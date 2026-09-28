@@ -34,8 +34,8 @@ I also enjoy experimenting with **AI-powered applications and automation**, espe
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,cpp,cs,python&theme=dark" alt="languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nest,dotnet,react,nextjs,tailwind,jest&theme=dark" alt="web" /><br/>
   <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,prisma,cloudflare&theme=dark" alt="database" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nest,dotnet,react,nextjs,tailwind,jest&theme=dark" alt="web" /><br/>
   <img src="https://skillicons.dev/icons?i=aws,gcp,nginx,docker,kubernetes,grafana,prometheus,linux,bash,git,githubactions,gitlab,jenkins,terraform&theme=dark" alt="devops" />
 </p>
 
