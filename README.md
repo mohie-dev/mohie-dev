@@ -93,7 +93,7 @@ AI & Automation
 ## 🤝 Connect With Me
 
 <p>
-  <a href="mailto:obaydafarow@gmail.com">
+  <a href="mailto:abdelrahman.m.mohie@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/mohie-dev" target="_blank">
